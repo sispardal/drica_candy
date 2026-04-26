@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drica Candy</title>
+
+    <!-- FONT AWESOME -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        background: #fff7fb;
+        color: #333;
+      }
+      header {
+        background: #ff69b4;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+      }
+      nav a {
+        margin: 0 10px;
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      section {
+        padding: 40px 20px;
+      }
+      .hero {
+        background: #ffe4ec;
+        text-align: center;
+      }
+      .hero h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+      }
+
+      .btn {
+        display: inline-block;
+        margin: 10px;
+        padding: 12px 20px;
+        background: #ff1493;
+        color: #fff;
+        border-radius: 8px;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+      }
+
+      .btn i {
+        margin-right: 8px;
+      }
+
+      .menu {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        background: #fff;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .contact input,
+      .contact textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: #ff69b4;
+        color: #fff;
+      }
+
+      .sticky {
+        position: fixed;
+        right: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        bottom: 20px;
+      }
+
+      .sticky a {
+        padding: 14px;
+        border-radius: 50%;
+        color: #fff;
+        text-align: center;
+        font-size: 20px;
+        text-decoration: none;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .whatsapp {
+        background: #25d366;
+      }
+      .instagram {
+        background: #e1306c;
+      }
+      .facebook {
+        background: #1877f2;
+      }
+
+      .pix {
+        background: #fff0f6;
+        border: 1px dashed #ff1493;
+        padding: 15px;
+        margin-top: 20px;
+        text-align: center;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Drica Candy 🍬</h1>
+      <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#menu">Cardápio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+      <h1>Doces que encantam!</h1>
+      <p>Encomende os melhores doces artesanais</p>
+
+      <a href="https://wa.me/5591987547702" class="btn">
+        <i class="fa-brands fa-whatsapp"></i> Pedir pelo WhatsApp
+      </a>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre Nós</h2>
+      <p>
+        A Drica Candy é especializada em doces artesanais feitos com amor e
+        ingredientes selecionados.
+      </p>
+    </section>
+
+    <section id="menu">
+      <h2>Cardápio</h2>
+      <div class="menu">
+        <div class="card">
+          <h3><i class="fa-solid fa-candy-cane"></i> Brigadeiro Gourmet</h3>
+          <p>R$ 3,00</p>
+        </div>
+
+        <div class="card">
+          <h3><i class="fa-solid fa-candy-cane"></i> Beijinho</h3>
+          <p>R$ 3,00</p>
+        </div>
+
+        <div class="card">
+          <h3><i class="fa-solid fa-cake-candles"></i> Bolo no Pote</h3>
+          <p>R$ 10,00</p>
+        </div>
+
+        <div class="card">
+          <h3><i class="fa-solid fa-cookie"></i> Trufas</h3>
+          <p>R$ 5,00</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pix">
+      <h3><i class="fa-solid fa-qrcode"></i> Pagamento via Pix</h3>
+
+      <p>Escaneie o QR Code:</p>
+
+      <img
+        src="https://api.qrserver.com/v1/create-qr-code/?data=03277212270&size=200x200"
+        alt="QR Code Pix"
+        style="margin: 15px 0"
+      />
+
+      <p>Ou copie a chave:</p>
+
+      <input type="text" value="032xxx122xx" id="pixKey" readonly />
+
+      <button onclick="copyPix()" class="btn">
+        <i class="fa-solid fa-copy"></i> Copiar Chave
+      </button>
+    </section>
+
+    <section id="contato" class="contact">
+      <h2>Contato</h2>
+
+      <input type="text" placeholder="Seu nome" />
+      <input type="email" placeholder="Seu email" />
+      <textarea placeholder="Sua mensagem"></textarea>
+
+      <button class="btn">
+        <i class="fa-solid fa-paper-plane"></i> Enviar
+      </button>
+    </section>
+
+    <footer>
+      <p>© 2026 Drica Candy - Todos os direitos reservados</p>
+    </footer>
+
+    <div class="sticky">
+      <a href="https://wa.me/5591987547702" target="_blank" class="whatsapp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <a
+        href="https://instagram.com/SEU_USUARIO"
+        target="_blank"
+        class="instagram"
+      >
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <a
+        href="https://facebook.com/SUA_PAGINA"
+        target="_blank"
+        class="facebook"
+      >
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+    </div>
+
+    <script>
+      const pixReal = "03277212270";
+
+      // máscara automática
+      function mascararPix(chave) {
+        return chave.slice(0, 3) + "***" + chave.slice(-5);
+      }
+
+      // mostrar mascarado na tela
+      document.getElementById("pixDisplay").innerText = mascararPix(pixReal);
+
+      // copiar completo
+      function copyPix() {
+        navigator.clipboard.writeText(pixReal);
+        alert("Chave Pix copiada!");
+      }
+    </script>
+  </body>
+</html>
